@@ -1,0 +1,24 @@
+# 🛡️ Reeshav’s Cybersecurity Notes
+
+Welcome to my journey into ethical hacking and cybersecurity!
+
+I'm currently exploring topics like:
+- 🧭 Network scanning (Nmap, IP basics)
+- 🐧 Working with Kali Linux & WSL on Windows
+- 🧪 Basic penetration testing
+- 🔍 Human observation and social engineering awareness
+- 🔐 Password security, hashing, and digital hygiene
+
+This repo will grow as I learn new tools and techniques.  
+I'm sharing summaries, scripts, and experiments — all strictly for **educational and ethical purposes**.
+
+> “To defeat a hacker, you must think like one — but never become one.” 👨‍💻
+
+---
+📚 Learning Resources I'm Using:
+- TryHackMe (Beginner Labs)
+- HackTheBox (Starting soon)
+- YouTube tutorials by STÖK, The Cyber Mentor
+- Books: *The Web Application Hacker’s Handbook* (planned)
+
+Feel free to fork, share, or contribute ideas!
